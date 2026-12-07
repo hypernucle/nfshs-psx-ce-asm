@@ -1,0 +1,7 @@
+# Visual Studio cache
+.vs/
+
+# Temp files
+asm/old/
+asm/sym/
+asm/log/
